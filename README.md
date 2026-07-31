@@ -6,28 +6,28 @@
 En kuratert og kategorisert samling av norske RSS-feeder for nyheter,
 offentlig informasjon, politikk, kultur og andre samfunnsområder.
 
-Samlingen leveres som én OPML-fil og kan importeres i NetNewsWire, Reeder og
-andre RSS-lesere med OPML-støtte.
+Samlingen leveres som én OPML-fil for NetNewsWire og Reeder.
 
 ## Kom i gang
 
 1. [Last ned OPML-filen](https://raw.githubusercontent.com/Yeloby/norske-rss-feeder/main/norske-rss-feeder.opml).
-2. Åpne importfunksjonen i RSS-leseren din.
+2. Åpne importfunksjonen i NetNewsWire eller Reeder.
 3. Velg den nedlastede filen.
 
-> [!NOTE]
+> [!IMPORTANT]
+> Du må bruke **NetNewsWire** eller **Reeder** for å importere denne samlingen.
+> OPML-filen er bygget opp med en mappestruktur som disse appene kan bevare.
+> Andre RSS-lesere støtter ikke nødvendigvis den nødvendige strukturen.
+>
 > En full import legger til 589 abonnementer fordelt på 135 mapper. Du kan
 > organisere eller fjerne abonnementer i RSS-leseren etter import.
 
-## Kompatible RSS-lesere
+## Nødvendig RSS-leser
 
 | App | Plattform | Merknad |
 | --- | --- | --- |
 | [NetNewsWire](https://netnewswire.com/) | macOS, iOS og iPadOS | Gratis og åpen kildekode |
 | [Reeder](https://reeder.app/) | Apple-enheter | Kommersiell app |
-
-OPML er et standardformat som støttes av en rekke andre RSS-lesere. Det er
-ikke nødvendig å bruke en av appene i tabellen.
 
 ## Innhold
 
