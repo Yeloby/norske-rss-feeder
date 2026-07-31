@@ -7,6 +7,12 @@ Samlingen inneholder 589 abonnementer fordelt på 135 mapper og leveres som en
 OPML-fil som kan importeres i **NetNewsWire**, **Reeder** og andre RSS-lesere
 med OPML-støtte.
 
+## RSS-lesere
+
+- [NetNewsWire](https://netnewswire.com/) for Mac, iPhone og iPad er gratis og
+  åpen kildekode.
+- [Reeder](https://reeder.app/) er tilgjengelig for Apple-enheter.
+
 ## Import
 
 1. Last ned [`norske-rss-feeder.opml`](./norske-rss-feeder.opml).
