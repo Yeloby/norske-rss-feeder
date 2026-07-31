@@ -1,0 +1,29 @@
+name: Valider OPML
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Kontroller samlingen
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Hent repoet
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Valider OPML
+        run: python3 scripts/validate_opml.py norske-rss-feeder.opml

@@ -1,0 +1,37 @@
+name: Rapporter en feil
+description: Rapporter en feed som er flyttet, ødelagt eller lagt ned
+title: "[Rettelse]: "
+labels:
+  - rettelse
+body:
+  - type: input
+    id: feed
+    attributes:
+      label: Feed
+      description: Navnet eller adressen til feeden
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem
+      options:
+        - Adressen virker ikke
+        - Feeden er flyttet
+        - Feeden er lagt ned
+        - Feil navn eller kategori
+        - Annet
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Ny adresse
+      description: Oppgi en ny adresse dersom du kjenner den
+  - type: textarea
+    id: details
+    attributes:
+      label: Detaljer
+      description: Beskriv hva som bør rettes
+    validations:
+      required: true
