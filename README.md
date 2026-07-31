@@ -4,14 +4,15 @@ En kategorisert samling norske RSS-feeder for nyheter, offentlig informasjon,
 politikk, kultur og andre samfunnsområder.
 
 Samlingen inneholder 589 abonnementer fordelt på 135 mapper og leveres som en
-OPML-fil som kan importeres i NetNewsWire og andre RSS-lesere med OPML-støtte.
+OPML-fil som kan importeres i **NetNewsWire**, **Reeder** og andre RSS-lesere
+med OPML-støtte.
 
-## Import i NetNewsWire
+## Import
 
 1. Last ned [`norske-rss-feeder.opml`](./norske-rss-feeder.opml).
-2. Åpne NetNewsWire.
-3. Velg **File → Import Subscriptions…**.
-4. Velg den nedlastede OPML-filen.
+2. Åpne NetNewsWire eller Reeder.
+3. Velg funksjonen for å importere abonnementer eller OPML.
+4. Velg den nedlastede filen.
 
 Vær oppmerksom på at en full import legger til mange abonnementer. De kan
 organiseres eller fjernes i RSS-leseren etter import.
