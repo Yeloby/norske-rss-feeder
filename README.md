@@ -14,8 +14,8 @@ Samlingen leveres som én OPML-fil for NetNewsWire og Reeder.
 2. Åpne importfunksjonen i NetNewsWire eller Reeder.
 3. Velg den nedlastede filen.
 
-> [!IMPORTANT]
-> Du må bruke **NetNewsWire** eller **Reeder** for å importere denne samlingen.
+> **Viktig:** Du må bruke **NetNewsWire** eller **Reeder** for å importere
+> denne samlingen.
 > OPML-filen er bygget opp med en mappestruktur som disse appene kan bevare.
 > Andre RSS-lesere støtter ikke nødvendigvis den nødvendige strukturen.
 >
