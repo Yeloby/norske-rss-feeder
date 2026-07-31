@@ -1,0 +1,40 @@
+name: Foreslå en feed
+description: Foreslå en ny RSS- eller Atom-feed
+title: "[Feed]: "
+labels:
+  - feed-forslag
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Navn
+      description: Navnet på kilden eller feeden
+    validations:
+      required: true
+  - type: input
+    id: feed_url
+    attributes:
+      label: Feed-adresse
+      description: Direkte HTTPS-adresse til RSS- eller Atom-feeden
+      placeholder: https://eksempel.no/feed.xml
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Nettsted
+      description: Nettstedet feeden tilhører
+      placeholder: https://eksempel.no/
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Foreslått kategori
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Tilleggsinformasjon
+      description: Forklar kort hvorfor feeden passer i samlingen

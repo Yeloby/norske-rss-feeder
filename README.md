@@ -1,34 +1,67 @@
 # Norske RSS-feeder
 
-En kategorisert samling norske RSS-feeder for nyheter, offentlig informasjon,
-politikk, kultur og andre samfunnsområder.
+[![Valider OPML](https://github.com/Yeloby/norske-rss-feeder/actions/workflows/validate-opml.yml/badge.svg)](https://github.com/Yeloby/norske-rss-feeder/actions/workflows/validate-opml.yml)
+[![Lisens: CC0 1.0](https://img.shields.io/badge/lisens-CC0%201.0-lightgrey.svg)](./LICENSE)
 
-Samlingen inneholder 589 abonnementer fordelt på 135 mapper og leveres som en
-OPML-fil som kan importeres i **NetNewsWire**, **Reeder** og andre RSS-lesere
-med OPML-støtte.
+En kuratert og kategorisert samling av norske RSS-feeder for nyheter,
+offentlig informasjon, politikk, kultur og andre samfunnsområder.
 
-## RSS-lesere
+Samlingen leveres som én OPML-fil og kan importeres i NetNewsWire, Reeder og
+andre RSS-lesere med OPML-støtte.
 
-- [NetNewsWire](https://netnewswire.com/) for Mac, iPhone og iPad er gratis og
-  åpen kildekode.
-- [Reeder](https://reeder.app/) er tilgjengelig for Apple-enheter.
+## Kom i gang
 
-## Import
+1. [Last ned OPML-filen](https://raw.githubusercontent.com/Yeloby/norske-rss-feeder/main/norske-rss-feeder.opml).
+2. Åpne importfunksjonen i RSS-leseren din.
+3. Velg den nedlastede filen.
 
-1. Last ned [`norske-rss-feeder.opml`](./norske-rss-feeder.opml).
-2. Åpne NetNewsWire eller Reeder.
-3. Velg funksjonen for å importere abonnementer eller OPML.
-4. Velg den nedlastede filen.
+> [!NOTE]
+> En full import legger til 589 abonnementer fordelt på 135 mapper. Du kan
+> organisere eller fjerne abonnementer i RSS-leseren etter import.
 
-Vær oppmerksom på at en full import legger til mange abonnementer. De kan
-organiseres eller fjernes i RSS-leseren etter import.
+## Kompatible RSS-lesere
 
-## Vedlikehold
+| App | Plattform | Merknad |
+| --- | --- | --- |
+| [NetNewsWire](https://netnewswire.com/) | macOS, iOS og iPadOS | Gratis og åpen kildekode |
+| [Reeder](https://reeder.app/) | Apple-enheter | Kommersiell app |
 
-RSS-adresser kan endres eller forsvinne over tid. Forslag til rettelser og nye
-feeder er velkomne som issues eller pull requests.
+OPML er et standardformat som støttes av en rekke andre RSS-lesere. Det er
+ikke nødvendig å bruke en av appene i tabellen.
+
+## Innhold
+
+- **589** RSS-abonnementer
+- **135** toppnivåmapper
+- Kilder innen blant annet nyheter, offentlig forvaltning, politikk, forskning,
+  kultur og samfunnsliv
+- Ingen kontoopplysninger, personlige synkroniseringsdata eller API-nøkler
+
+Filen er eksportert for bruk i RSS-lesere. Repoet speiler ikke artiklene eller
+annet innhold som publiseres av kildene.
+
+## Kvalitetskontroll
+
+Hver endring valideres automatisk med GitHub Actions. Kontrollen bekrefter at:
+
+- filen er gyldig XML med forventet OPML-struktur
+- alle abonnementer har navn og en gyldig HTTP(S)-adresse
+- feed-adressene er unike
+- samlingen inneholder mapper og abonnementer
+
+Kontrollen kan også kjøres lokalt:
+
+```bash
+python3 scripts/validate_opml.py norske-rss-feeder.opml
+```
+
+## Bidra
+
+Feeder kan flyttes, endres eller forsvinne. Rettelser og forslag til nye
+kilder er velkomne. Les [bidragsveiledningen](./CONTRIBUTING.md) før du åpner
+et issue eller en pull request.
 
 ## Lisens
 
-Samlingen er frigitt under [CC0 1.0 Universal](./LICENSE). Innhold som hentes
-fra de enkelte RSS-feedene tilhører de respektive utgiverne.
+Selve samlingen er frigitt under [CC0 1.0 Universal](./LICENSE). Innhold som
+hentes fra de enkelte RSS-feedene, tilhører de respektive utgiverne.
